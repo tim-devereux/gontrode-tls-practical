@@ -18,11 +18,12 @@ these files:
 - `gontrode_2023_30m_grid.laz`
 - `gontrode_2026_15m_grid.laz`
 
-Paste the download links you were given into `URLS` in the data cell of the
-notebook, and the cell fetches the files when it is run.
+In Colab the notebooks read them from a folder called `gontrode` in your
+Google Drive, which the data cell connects to when it is run. If the folder
+was shared with you, add a shortcut to it in *My Drive* first.
 
-To use local copies instead, put them in a folder and set the environment
-variable `GONTRODE_DATA` to that folder before starting Jupyter.
+Elsewhere, put the files in a folder `data` next to the notebooks, or set the
+environment variable `GONTRODE_DATA` to the folder that holds them.
 
 ## Running
 
