@@ -1,0 +1,10 @@
+# point clouds are too large for git; the notebooks download them
+*.laz
+*.las
+original/
+data/
+
+# notebook outputs
+*.csv
+*.tif
+.ipynb_checkpoints/
